@@ -7,12 +7,14 @@ You will find documentation on each of my modules, and also some tips on how to 
 as Meta Morph is an open source project, I welcome contributions to this wiki
 
 
-you can find more about Meta Morph, including discussons on PolyExpression.com  [polyexpression.com](https://community.polyexpression.com/tag/meta-morph)
+you can find more about Meta Morph, including discussons on PolyExpression.com  
+[polyexpression.com](https://community.polyexpression.com/tag/meta-morph)
 
 
 a short demo of Meta Morph can be found on my youtube channel [here](https://youtu.be/oFpc06b8Pdk)
 
 how it all began, and why [here](https://community.polyexpression.com/t/meta-morph-a-new-beginning/1708/1)
+
 an introduction into Meta Morph and how to use [here](https://community.polyexpression.com/t/meta-morph-an-introduction/1757)
 
 # How to use this WIKI
