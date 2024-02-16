@@ -7,7 +7,10 @@ https://ko-fi.com/thetechnobear
 
 
 ## Menu Items
-none
+|Name | Values |Desc|
+|---|---|---|
+|On Release| on/off (def off) | create trig/toggle on release of key|
+|Exclusive| on/off (def off) | functions are 'exclusive' for toggle|
 
 
 ### Parameters
@@ -49,8 +52,18 @@ Gate : means the function will gate whilst you hold the key
 Trig : when you press/release the key, you will get a momentary trigger
 Toggle: press/release will toggle the state of the functions output.
 
-Function12 is similar but with 12 functions, but less configurable
+
+Toggle (exclusive), functions are exclusive. activating one will deactivate others.
+note: 
+this does NOT mean you always have one active, you can still disable the active one.
+
+
+Function12 is similar but with 12 functions, but less configurable.
+
 
 ## Tips
 the LED will only be lit on Eigenharp IF the relevant output is connected.
 
+you can feed Z into Gate, there is hystersis set to 2v and 0.2v to prevent bounce.
+
+tip: I tend to use Function12, at least for intial patching, then move to this for honing my patch.

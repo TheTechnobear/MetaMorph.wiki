@@ -7,8 +7,10 @@ https://ko-fi.com/thetechnobear
 
 
 ## Menu Items
-none
-
+|Name | Values |Desc|
+|---|---|---|
+|On Release| on/off (def off) | create trig/toggle on release of key|
+|Exclusive| on/off (def off) | functions are 'exclusive' for toggle|
 
 ### Parameters
 |Name | Values |Desc|
@@ -52,7 +54,12 @@ Toggle: press/release will toggle the state of the functions output.
 
 Function is similar but with 4 functions, is more configurable
 
+Toggle (exclusive), functions are exclusive. activating one will deactivate others.
+note: 
+this does NOT mean you always have one active, you can still disable the active one.
+
 
 ## Tips
-the LED will only be lit on Eigenharp IF the relevant output is connected.
-so its fine to have 'unused' functions
+the LED will only be lit on Eigenharp IF the relevant output is connected,so its fine to have 'unused' functions
+
+you can feed Z into Gate, there is hystersis set to 2v and 0.2v to prevent bounce.

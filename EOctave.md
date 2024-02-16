@@ -1,5 +1,6 @@
 # Octave : octave switch for your harp
 
+note: Alpha release : so functionlity can change, and you may have to update your patch
 
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.

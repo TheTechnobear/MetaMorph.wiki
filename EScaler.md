@@ -21,12 +21,16 @@ https://ko-fi.com/thetechnobear
 |x Col| +/- 24| Column multpiler|
 
 ### Pitch Bend Range
+|Name | Values|Desc|
+|---|---|---|
 |Note| +/- 12| Pitch bend range for note input|
 |Global| +/- 12|Pitch bend range for global input |
 
 |Ref Note| +/- 12| Reference note for start of scale|
 
 ### LEDS 1-3
+|Name | Values|Desc|
+|---|---|---|
 |Scale Degree| 0-11| degree of scale to light|
 |Colour| off, red, green , orange|colour for led, or off |
 
@@ -40,6 +44,8 @@ https://ko-fi.com/thetechnobear
 |KG| **special** |represents information about the keygroup|
 
 ### Outputs
+|Name | Values|Desc|
+|---|---|---|
 |v/oct | -10 to + 10v | v/oct output|
 |LED | **special** | digital stream used to populate leds on harp|
 
