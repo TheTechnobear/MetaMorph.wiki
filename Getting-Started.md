@@ -1,23 +1,48 @@
 # Overview 
-This page details some information about how to get started with Meta Morph
+This topic details how to get started with Meta Morph
+
+## Statis
+Platform Supported: 
+- MacOS  - apple silicon and intel (64 bit)  
+
+VCV Rack:  
+- tested on both VCV Free and VCV Rack pro 
 
 
-# Installation
+## Downloading
+**Currently**, distribution is direct from my Github repo, rather than the VCV Rack store.
 
-Currently, I distribute the VCV plugin via my github page
-you will find there release here 
-https://github.com/TheTechnobear/MetaMorph/releases
-
-
-you will need to copy the relevant file (for your platform) to you vcvrack plugins folder.
+You can find the current release here: [download here](https://github.com/TheTechnobear/MetaMorph/releases)
 
 
-it should be noted, these plugins will work fine with both VCV Rack Free and Pro.
+## Documentation 
+including getting started, and documentation on the modules can be found on the projects wiki page [here](https://github.com/TheTechnobear/MetaMorph/wiki)
 
-## youtube video
+you may also find useful videos on my YouTube channel: [here](https://www.youtube.com/@TheTechnobear)
 
-Here i go talk about what Meta Morph is, and how to use it
-https://www.youtube.com/watch?v=WSHq2FS4fo0
+## Support 
+Please bare mind this is a FREE open source project I develop in my own spare time, I support as well as I can, and with the time I have available... and I also have other hobbies, including music making :laughing: 
+
+if you would like to support me, for my efforts on this (and other) projects, 
+you can buy me a coffee via ko-fi : [here](https://ko-fi.com/thetechnobear) :coffee: 
 
 
+
+## Installation 
+- download the vcvplugin file that matches your platform
+- copy this file into your rack2 plugins folder
+for apple silicon: ```~/Documents/Rack2/plugins-mac-arm64 ```
+for intel: ```~/Documents/Rack2/plugins-mac-x64 ```
+- restart VCV Rack.
+
+
+## where next?
+I created a short video on how to patch. [here](https://www.youtube.com/watch?v=WSHq2FS4fo0)
+it was based on older panels but the basics remain the same.
+also you will find tutorial patches in the plugin folder, see [this post](https://community.polyexpression.com/t/meta-morph-share-your-patches)
+
+
+## New to VCV Rack / Modular?
+Then, head over to [OmriCohen's YouTube channel](https://www.youtube.com/@OmriCohen-Music), frankly, I cannot recommend his channel highly enough. Omri covers everything from beginners to advanced, has fantastic musical examples... and is highly entertaining too.
+why are you still here?
 
