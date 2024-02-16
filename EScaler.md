@@ -86,8 +86,9 @@ Finally, for visualisation, then LED section allows us to light up to 3 differen
 ### Scale files
 
 we use scala file format to defined scales, as these are freely available to download
-place the ones you want to use in 
-documents/Rack2/MetaMorph/scales
+a huge number can be found here: https://www.huygens-fokker.org/scala/
+
+user scale files should be located in: ```~/Documents/Rack2/MetaMorph/scales```
 
 
 **important note** 

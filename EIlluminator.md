@@ -41,7 +41,8 @@ then dont connnect the scaler led output, an use this instead
 this is a json format file.
 text based so you can edit with any text editor
 
-located in documents/Rack2/MetaMorph/Patterns
+user pattern files should be located in ```~/Documents/Rack2/MetaMorph/scales```
+
 
 diamond.json is an example file, which you can use as a template.
 
