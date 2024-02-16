@@ -40,7 +40,9 @@ tip: its worth reading thru these once, just to know 'whats there', as you are l
 # Other Resources 
 
 Polyexpression.com [https://community.polyexpression.com/tag/meta-morph](https://community.polyexpression.com/tag/meta-morph)
+
 VCVRack Website : [https://www.vcvrack.com](https://www.vcvrack.com)
+
 TheTechnobear Youtube : [https://www.youtube.com/@TheTechnobear](https://www.youtube.com/@TheTechnobear)
 
 # Contributing
