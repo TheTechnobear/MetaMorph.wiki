@@ -1,7 +1,7 @@
 # Overview 
 This topic details how to get started with Meta Morph
 
-## Statis
+## Status
 Platform Supported: 
 - MacOS  - apple silicon and intel (64 bit)  
 
