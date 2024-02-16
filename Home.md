@@ -50,3 +50,6 @@ TheTechnobear Youtube : [https://www.youtube.com/@TheTechnobear](https://www.you
 Please contribute to the improvement of this wiki....
 
 how? please check this topic :  [[Contributing to this wiki|Contributing]]
+
+
+note: This wiki is a WIP
