@@ -21,14 +21,11 @@ Z : represents the pressure on a key, 0v to 10v
 you must connect KEY, KG and LED (optional) to other Meta Morph modules of the same name - these are NOT general purpose voltages.
 e.g. Key is NOT v/oct. to get a v/oct you must use SCALER, which translates KEY to v/oct.
 
-## Polyphony
-Polyphony is your main control over CPU usage, use it wisely !
-e.g. if you have 16 voices the patch will use 16x resources.
-be careful particularly with Split and Switch use these to reduce polyphony!
-
-note: split/switch will only reduce polyphony, so you can reduce at the 'highest level' then leave at 16 at lower levels
-
-# Other tips
+# Tips
 - ## [[Polyphony|Polyphony]]
 - ## [[Audio Clock|Audio Clock]]
+- ## [[Sample & Hold|SandH]]
+- ## [[Avoiding Clicks|AvoidClicks]]
+- ## [[Common term|CommonTerms]]
+ 
 
