@@ -9,7 +9,7 @@ tips n' tricks can be found on the polyexpression forum [here](https://community
 ## Tips
 - ## [[Polyphony|Polyphony]]
 - ## [[Audio Clock|Audio Clock]]
-- ## [[Sample & Hold|SandH]]
+- ## [[Sample & Hold|Sample and Hold]]
 - ## [[Avoiding Clicks|AvoidClicks]]
 - ## [[Common terms and conventions|CommonTerms]]
  
