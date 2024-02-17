@@ -28,6 +28,7 @@ be careful particularly with Split and Switch use these to reduce polyphony!
 
 note: split/switch will only reduce polyphony, so you can reduce at the 'highest level' then leave at 16 at lower levels
 
-
+# Other tips
+- ## [[Polyphony|Polyphony]]
 - ## [[Audio Clock|Audio Clock]]
 
