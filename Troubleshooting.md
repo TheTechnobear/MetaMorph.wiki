@@ -9,6 +9,8 @@ check the Rack2/plugins-mac-* folder for a MetaMorph folder if it does not exist
 
 ## loading a patch, no sound or activity on Eigenharp module.
 have you set your audio interface on the AUDIO module?
+see [[Audio Clock|Audio Clock]] topic
+
 
 
 ## Pico not working
