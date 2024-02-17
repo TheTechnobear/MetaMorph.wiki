@@ -1,8 +1,11 @@
 ## Avoiding clicks
 
-a simple voice patch will do something like
+a simple voice patch will do something like:
+
 Key -> (key) Scaler Key (v/oct) -> (v/oct) Oscillator -> VCA 
+
 Z -> VCA -> Output
+
 this is fine for testing, but you may notice that you get some clicks when you initially press a key - it really spoils the sound.
 
 reason: on the Eigenharp Z is very sensitive and will jump from 0 virtually instantaneously, and some audio discontinuities, if you drive a VCA directly.
