@@ -7,6 +7,7 @@ tips n' tricks can be found on the polyexpression forum [here](https://community
 
 
 ## Tips
+- ## [[Troubleshooting|Troubleshooting]]
 - ## [[Polyphony|Polyphony]]
 - ## [[Audio Clock|Audio Clock]]
 - ## [[Sample & Hold|Sample and Hold]]
