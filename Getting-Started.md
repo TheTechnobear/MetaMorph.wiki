@@ -41,6 +41,8 @@ I created a short video on how to patch. [here](https://www.youtube.com/watch?v=
 it was based on older panels but the basics remain the same.
 also you will find tutorial patches in the plugin folder, see [this post](https://community.polyexpression.com/t/meta-morph-share-your-patches)
 
+**note: when loading/creating new patches you configure the vcv AUDIO module to point to you audio interface**
+
 
 ## New to VCV Rack / Modular?
 Then, head over to [OmriCohen's YouTube channel](https://www.youtube.com/@OmriCohen-Music), frankly, I cannot recommend his channel highly enough. Omri covers everything from beginners to advanced, has fantastic musical examples... and is highly entertaining too.
