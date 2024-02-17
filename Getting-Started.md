@@ -43,6 +43,8 @@ also you will find tutorial patches in the plugin folder, see [this post](https:
 
 **note: when loading/creating new patches you need to configure the vcv AUDIO module to point to you audio interface**
 
+if you have other issues, please see my [troubleshooting topic](https://github.com/TheTechnobear/MetaMorph/wiki/Troubleshooting)
+
 
 ## New to VCV Rack / Modular?
 Then, head over to [OmriCohen's YouTube channel](https://www.youtube.com/@OmriCohen-Music), frankly, I cannot recommend his channel highly enough. Omri covers everything from beginners to advanced, has fantastic musical examples... and is highly entertaining too.
