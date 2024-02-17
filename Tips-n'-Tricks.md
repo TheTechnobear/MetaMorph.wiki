@@ -11,6 +11,6 @@ tips n' tricks can be found on the polyexpression forum [here](https://community
 - ## [[Audio Clock|Audio Clock]]
 - ## [[Sample & Hold|SandH]]
 - ## [[Avoiding Clicks|AvoidClicks]]
-- ## [[Common term|CommonTerms]]
+- ## [[Common terms and conventions|CommonTerms]]
  
 
